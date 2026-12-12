@@ -1,0 +1,16 @@
+{
+  "name": "folio-document-review",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:core": "node --test tests/core.test.mjs",
+    "replay": "node scripts/replay.mjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "pdfjs-dist": "5.6.205"
+  }
+}
